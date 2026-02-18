@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+output.txt
+error.txt
+.gemini/
+.agent/
+.DS_Store
